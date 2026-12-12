@@ -1,121 +1,76 @@
-<!-- Mohamed Aziz Maghraoui | Professional GitHub Profile -->
-
+<!-- Premium dark developer profile -->
 <div align="center">
   <img src="assets/profile-banner.svg" alt="Mohamed Aziz Maghraoui — Full-Stack & 3D Web Developer" width="100%" />
-  <br/>
   <h3>FULL-STACK DEVELOPER · 3D WEB · CREATIVE DEVELOPMENT</h3>
-  <p>Turning ideas into modern web applications and immersive digital experiences.</p>
-  <a href="https://github.com/mohamed-aziz-maghraoui">
-    <img src="https://img.shields.io/badge/PROFILE-GITHUB-8B9CFF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
-  </a>
+  <p>Building modern web applications and immersive digital experiences.</p>
+  <a href="https://github.com/mohamed-aziz-maghraoui"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+  <a href="https://github.com/mohamed-aziz-maghraoui?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-7C3AED?style=for-the-badge&logo=github" alt="Projects"/></a>
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-<table>
-<tr>
-<td width="58%" valign="top">
+I'm **Mohamed Aziz Maghraoui**, a junior Full-Stack Developer focused on building useful web products and visually engaging digital experiences.
 
-I'm **Mohamed Aziz Maghraoui**, a junior developer interested in building useful web products and visually engaging digital experiences.
+- 💻 Main development focus: **JavaScript, React, and Node.js**.
+- 🌐 Building responsive interfaces, APIs, and full-stack applications.
+- 🧊 Exploring interactive 3D experiences for the web.
+- 🛠️ Developing backend and database skills through practical projects.
+- 🤝 Open to collaboration and junior Full-Stack opportunities.
 
-```js
-const mohamed = {
-  role: "Full-Stack & 3D Web Developer",
-  focus: [
-    "Modern Web Applications",
-    "Interactive 3D Experiences",
-    "Creative Frontend Development"
-  ],
-  mainStack: ["JavaScript", "React", "Node.js"],
-  exploring: ["Three.js", "Java", "Spring Boot"],
-  currentlyGrowing: true
-};
-```
+## Tech Stack
 
-- 🚀 Developing full-stack and interactive web projects.
-- 🎨 Interested in 3D interfaces and creative web experiences.
-- 📚 Learning by building, experimenting and improving.
-- 🤝 Open to junior opportunities and collaboration.
+### Frontend & Frameworks
 
-</td>
-<td width="42%" valign="middle" align="center">
-  <img src="https://avatars.githubusercontent.com/u/332894429?v=4" width="250" alt="Mohamed Aziz Maghraoui GitHub avatar"/>
-  <br/><br/>
-  <i>Code. Create. Explore. Repeat.</i>
-</td>
-</tr>
-</table>
-
-## 🤝 Connect With Me
-
-<div align="center">
-  <a href="https://github.com/mohamed-aziz-maghraoui">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</div>
-
-*More contact links can be added when you share your LinkedIn or portfolio URL.*
-
-## 🧰 Tech Stack
-
-### Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=js,react,html,css,tailwind" alt="JavaScript, React, HTML, CSS and Tailwind CSS"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind" alt="HTML, CSS, JavaScript, React, Next.js and Tailwind CSS"/>
 </p>
 
 ### Backend, Database & Tools
+
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,java,spring,python,postgres,docker,git,github" alt="Node.js, Java, Spring, Python, PostgreSQL, Docker, Git and GitHub"/>
-</p>
-<p>
-  <sub>Python: foundational knowledge · Java/Spring Boot: project experience and ongoing development.</sub>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,php,laravel,postgres,mysql,supabase,docker,git,github,postman,vscode" alt="Node.js, Express, Java, Spring Boot, PHP, Laravel, PostgreSQL, MySQL, Supabase, Docker, Git, GitHub, Postman and VS Code"/>
 </p>
 
-### 3D & Creative Web
+### 3D & Creative Development
+
 <p>
-  <img src="https://skillicons.dev/icons?i=threejs,webgl" alt="Three.js and WebGL"/>
+  <img src="https://skillicons.dev/icons?i=threejs,blender" alt="Three.js and Blender"/>
 </p>
 
-## 🚀 Featured Projects
+### Additional Technologies
+
+- **Authentication:** Keycloak, JWT, role-based access control
+- **AI integration:** LLM-powered application features
+- **Programming:** Python fundamentals
+
+<sub>My strongest day-to-day stack is JavaScript / React / Node.js. Other technologies reflect project work and ongoing learning.</sub>
+
+## Featured Projects
 
 <div align="center">
-  <a href="https://github.com/mohamed-aziz-maghraoui/portifilio-3D-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=portifilio-3D-&theme=tokyonight&hide_border=true" alt="3D Portfolio repository"/>
-  </a>
-  <a href="https://github.com/mohamed-aziz-maghraoui/3d-character-website">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=3d-character-website&theme=tokyonight&hide_border=true" alt="3D Character Website repository"/>
-  </a>
-  <a href="https://github.com/mohamed-aziz-maghraoui/Brain-And-Body-3D-website">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=Brain-And-Body-3D-website&theme=tokyonight&hide_border=true" alt="Brain and Body 3D repository"/>
-  </a>
-  <a href="https://github.com/mohamed-aziz-maghraoui/e-commerce">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=e-commerce&theme=tokyonight&hide_border=true" alt="E-commerce repository"/>
-  </a>
+  <a href="https://github.com/mohamed-aziz-maghraoui/portifilio-3D-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=portifilio-3D-&theme=tokyonight&hide_border=true" alt="3D Portfolio"/></a>
+  <a href="https://github.com/mohamed-aziz-maghraoui/3d-character-website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=3d-character-website&theme=tokyonight&hide_border=true" alt="3D Character Website"/></a>
+  <a href="https://github.com/mohamed-aziz-maghraoui/Brain-And-Body-3D-website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=Brain-And-Body-3D-website&theme=tokyonight&hide_border=true" alt="Brain and Body 3D"/></a>
+  <a href="https://github.com/mohamed-aziz-maghraoui/e-commerce"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=e-commerce&theme=tokyonight&hide_border=true" alt="E-Commerce"/></a>
+  <a href="https://github.com/mohamed-aziz-maghraoui/Saas"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=Saas&theme=tokyonight&hide_border=true" alt="SaaS"/></a>
+  <a href="https://github.com/mohamed-aziz-maghraoui/Freight-Services-3d-website-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=Freight-Services-3d-website-&theme=tokyonight&hide_border=true" alt="Freight Services 3D"/></a>
 </div>
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mohamed-aziz-maghraoui&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-aziz-maghraoui&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohamed-aziz-maghraoui&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-aziz-maghraoui&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
   <br/>
   <img width="70%" src="https://streak-stats.demolab.com?user=mohamed-aziz-maghraoui&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-  <br/>
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohamed-aziz-maghraoui&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph"/>
-</div>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mohamed-aziz-maghraoui&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies"/>
 </div>
 
 ---
 
 <div align="center">
-  <h3>Thanks for visiting my profile!</h3>
-  <p><i>Always learning. Always building.</i></p>
-  <a href="https://github.com/mohamed-aziz-maghraoui?tab=repositories">Explore all my repositories →</a>
+  <h3>Let's build something meaningful.</h3>
+  <p>Always learning. Always building.</p>
+  <a href="https://github.com/mohamed-aziz-maghraoui?tab=repositories">Explore my repositories →</a>
 </div>
