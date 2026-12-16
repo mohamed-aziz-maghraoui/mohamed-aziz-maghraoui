@@ -4,9 +4,9 @@
 
 # Mohamed Aziz Maghraoui
 
-### Full-Stack + 3D Web Developer · React · Next.js · Node.js · Laravel · Three.js
+### Full-Stack Developer · React · TypeScript · Node.js · Firebase · Interactive Web
 
-Building full-stack SaaS platforms, secure web applications, and immersive 3D web experiences.
+Building full-stack web applications, SaaS interfaces, and interactive digital experiences.
 
 <a href="https://medazizmaghraoui.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/med-aziz-maghraoui"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
@@ -22,64 +22,43 @@ I'm a Full-Stack + 3D Web Developer and graduate in **Software Engineering and I
 
 I build web applications and SaaS products across the full development lifecycle: requirements analysis, database design, REST API development, responsive interfaces, authentication, application security, and Docker-based deployment.
 
-- **Main stack:** React, Next.js, JavaScript / TypeScript, Laravel, Node.js / Express.
-- **Backend experience:** Spring Boot, PHP, Java, Python, Django and Flask.
-- **Data:** PostgreSQL, Supabase, MySQL, SQL schema design and query optimization.
-- **Security:** JWT, Keycloak, RBAC, Row-Level Security (RLS), OWASP Top 10.
-- **DevOps & collaboration:** Docker, Git, GitHub, Netlify, Agile / Scrum.
-- **Additional interests:** Three.js, 3D web experiences and LLM integration.
+- **Core frontend:** JavaScript (ES6+), TypeScript, React 19, HTML, CSS, Tailwind CSS, Vite.
+- **Backend:** Node.js, Express, PHP / Laravel, Java / Spring Boot.
+- **Data & cloud:** Firebase Authentication, Cloud Firestore, PostgreSQL, MySQL, Supabase.
+- **Interactive UI:** Framer Motion, Motion, Lenis; Three.js exploration.
+- **Engineering practices:** REST APIs, authentication, role-based access, input validation, automated tests, Git, Docker.
+- **AI integration:** LLM integration and Supabase Edge Functions (project experience).
 
 ## Tech Stack
 
-### Frontend Frameworks & UI
-
+### Core — actively used in repositories
 <p>
   <img src="https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js"/>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
 </p>
 
-### Backend, Database & Tools
-
+### Backend & Data
 <p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
-  <img src="https://img.shields.io/badge/Laravel_12-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 12"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
 </p>
 
-### 3D Web, APIs & AI
-
-- **3D:** Three.js
-- **API development:** REST APIs, Supabase Edge Functions
-- **AI:** LLM integration in web applications
-
-### Security & Architecture
-
-- **Authentication & authorization:** JWT, Keycloak, RBAC, Row-Level Security (RLS)
-- **Application security:** OWASP Top 10
-- **Cybersecurity practice:** Network security, ethical hacking and CTF challenges
+### Additional project / professional experience
+- **PHP & Laravel · Java & Spring Boot:** professional and project experience.
+- **Three.js:** interactive 3D web exploration; do not present as the main production stack yet.
+- **Framer Motion / Motion / Lenis:** animations and smooth-scrolling interfaces.
+- **Python:** basic knowledge.
+- **Security:** Firebase rules, JWT, Keycloak, RBAC, RLS, OWASP fundamentals.
+- **Tools:** Git, GitHub, Docker, Netlify, Postman.
 
 ## Professional Experience
 
@@ -118,15 +97,14 @@ Multi-tenant financial management platform for SMEs and individuals.
 - Built an interactive ordering experience with product carousel, categorized menu, cart, combos and drinks.
 - Added multi-location information, opening hours, interface animations and a responsive contact form.
 
-## GitHub Projects
+## Featured GitHub Projects
 
 <div align="center">
-  <a href="https://github.com/mohamed-aziz-maghraoui/portifilio-3D-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=portifilio-3D-&theme=tokyonight&hide_border=true" alt="3D Portfolio"/></a>
-  <a href="https://github.com/mohamed-aziz-maghraoui/3d-character-website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=3d-character-website&theme=tokyonight&hide_border=true" alt="3D Character Website"/></a>
-  <a href="https://github.com/mohamed-aziz-maghraoui/Brain-And-Body-3D-website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=Brain-And-Body-3D-website&theme=tokyonight&hide_border=true" alt="Brain and Body 3D"/></a>
-  <a href="https://github.com/mohamed-aziz-maghraoui/e-commerce"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=e-commerce&theme=tokyonight&hide_border=true" alt="E-Commerce"/></a>
-  <a href="https://github.com/mohamed-aziz-maghraoui/Saas"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=Saas&theme=tokyonight&hide_border=true" alt="SaaS"/></a>
-  <a href="https://github.com/mohamed-aziz-maghraoui/restaumaghraoui"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=restaumaghraoui&theme=tokyonight&hide_border=true" alt="Restaurant ordering website"/></a>
+  <a href="https://github.com/mohamed-aziz-maghraoui/portifilio-3D-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=portifilio-3D-&theme=tokyonight&hide_border=true" alt="Portfolio"/></a>
+  <a href="https://github.com/mohamed-aziz-maghraoui/restaumaghraoui"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=restaumaghraoui&theme=tokyonight&hide_border=true" alt="Restaurant Ordering App"/></a>
+  <a href="https://github.com/mohamed-aziz-maghraoui/Saas"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=Saas&theme=tokyonight&hide_border=true" alt="Halden CRM"/></a>
+  <a href="https://github.com/mohamed-aziz-maghraoui/e-commerce"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=e-commerce&theme=tokyonight&hide_border=true" alt="Runway Fashion Lookbook"/></a>
+  <a href="https://github.com/mohamed-aziz-maghraoui/Brain-And-Body-3D-website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=Brain-And-Body-3D-website&theme=tokyonight&hide_border=true" alt="SynapseX"/></a>
 </div>
 
 ## Education
