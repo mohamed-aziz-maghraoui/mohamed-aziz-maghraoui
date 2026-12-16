@@ -4,7 +4,7 @@
 
 # Mohamed Aziz Maghraoui
 
-### Full-Stack Developer · React · TypeScript · Node.js · Firebase · Interactive Web
+### Full-Stack + 3D Web Developer · React · TypeScript · Node.js · Firebase
 
 Building full-stack web applications, SaaS interfaces, and interactive digital experiences.
 
@@ -54,7 +54,7 @@ I build web applications and SaaS products across the full development lifecycle
 
 ### Additional project / professional experience
 - **PHP & Laravel · Java & Spring Boot:** professional and project experience.
-- **Three.js:** interactive 3D web exploration; do not present as the main production stack yet.
+- **Three.js:** used in the Gelato Lab 3D studio with custom models and procedural textures.
 - **Framer Motion / Motion / Lenis:** animations and smooth-scrolling interfaces.
 - **Python:** basic knowledge.
 - **Security:** Firebase rules, JWT, Keycloak, RBAC, RLS, OWASP fundamentals.
@@ -104,7 +104,7 @@ Multi-tenant financial management platform for SMEs and individuals.
   <a href="https://github.com/mohamed-aziz-maghraoui/restaumaghraoui"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=restaumaghraoui&theme=tokyonight&hide_border=true" alt="Restaurant Ordering App"/></a>
   <a href="https://github.com/mohamed-aziz-maghraoui/Saas"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=Saas&theme=tokyonight&hide_border=true" alt="Halden CRM"/></a>
   <a href="https://github.com/mohamed-aziz-maghraoui/e-commerce"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=e-commerce&theme=tokyonight&hide_border=true" alt="Runway Fashion Lookbook"/></a>
-  <a href="https://github.com/mohamed-aziz-maghraoui/Brain-And-Body-3D-website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=Brain-And-Body-3D-website&theme=tokyonight&hide_border=true" alt="SynapseX"/></a>
+  <a href="https://github.com/mohamed-aziz-maghraoui/gelato-lab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamed-aziz-maghraoui&repo=gelato-lab&theme=tokyonight&hide_border=true" alt="Gelato Lab 3D and AI Concierge"/></a>
 </div>
 
 ## Education
