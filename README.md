@@ -4,9 +4,9 @@
 
 # Mohamed Aziz Maghraoui
 
-### Full-Stack Developer · React · Next.js · Laravel · Node.js · Spring Boot
+### Full-Stack + 3D Web Developer · React · Next.js · Node.js · Laravel · Three.js
 
-Building SaaS platforms, secure web applications, and interactive digital experiences.
+Building full-stack SaaS platforms, secure web applications, and immersive 3D web experiences.
 
 <a href="https://medazizmaghraoui.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/med-aziz-maghraoui"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
@@ -18,7 +18,7 @@ Building SaaS platforms, secure web applications, and interactive digital experi
 
 ## About Me
 
-I'm a Full-Stack Developer and graduate in **Software Engineering and Information Systems** (*Licence en Génie Logiciel et Systèmes d’Information*), with **Mention Très Bien**.
+I'm a Full-Stack + 3D Web Developer and graduate in **Software Engineering and Information Systems** (*Licence en Génie Logiciel et Systèmes d’Information*), with **Mention Très Bien**.
 
 I build web applications and SaaS products across the full development lifecycle: requirements analysis, database design, REST API development, responsive interfaces, authentication, application security, and Docker-based deployment.
 
